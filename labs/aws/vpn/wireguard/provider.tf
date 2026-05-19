@@ -2,15 +2,16 @@ terraform {
   required_providers {
     aws = {
       source = "hashicorp/aws"
-      #version = "~> 3.0"
     }
     local = {
       source = "hashicorp/local"
     }
+    external = {
+      source = "hashicorp/external"
+    }
   }
 }
 
-# Configure the AWS Provider
 provider "aws" {
   region = "us-east-1"
 }
